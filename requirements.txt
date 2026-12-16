@@ -1,0 +1,7 @@
+streamlit
+groq
+PyMuPDF
+sentence-transformers
+faiss-cpu
+tiktoken
+numpy
